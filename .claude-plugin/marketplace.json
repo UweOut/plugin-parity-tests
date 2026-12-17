@@ -1,0 +1,13 @@
+{
+ "name": "parity-tests",
+ "owner": {
+  "name": "Test"
+ },
+ "plugins": [
+  {
+   "name": "parity-kit",
+   "source": "./plugins/parity-kit",
+   "description": "One plugin with every part."
+  }
+ ]
+}
